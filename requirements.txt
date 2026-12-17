@@ -1,0 +1,19 @@
+# Core data processing
+numpy
+pandas
+openpyxl
+scipy
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+
+# Notebook
+jupyter
+ipykernel
